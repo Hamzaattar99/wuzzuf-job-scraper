@@ -1,0 +1,32 @@
+# Wuzzuf Job Scraper
+
+A Python project to scrape job postings from [Wuzzuf](https://wuzzuf.net) and export them to an Excel file.  
+This tool allows users to search for any job category and collect information such as job title, company, location, and required skills.
+
+---
+
+## Features
+
+- Dynamic search: Users can input any job category.
+- Extracts job information including:
+  - Job Title
+  - Company Name
+  - Location
+  - Required Skills
+- Exports the collected data to an Excel file (`jobs.xlsx`), **overwriting previous data on each run**.
+
+---
+
+## Requirements
+
+- Python 3.x
+- Libraries:
+  - `requests`
+  - `beautifulsoup4`
+  - `pandas`
+  - `openpyxl` (for Excel export)
+
+Install the required libraries using pip:
+
+```bash
+pip install requests beautifulsoup4 pandas openpyxl
